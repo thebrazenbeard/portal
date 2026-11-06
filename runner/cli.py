@@ -87,6 +87,8 @@ from .verify import verify_attempt
 from .work_units import WorkUnit, WorkUnitStatus, work_unit_fingerprint
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 
 
