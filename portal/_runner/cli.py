@@ -89,6 +89,8 @@ from .verify import verify_attempt
 from .work_units import WorkUnit, WorkUnitStatus, work_unit_fingerprint
 
 
+import utils.transport
+import utils.session
 ROOT = resource_root()
 # Distinguish the public checkout (or installed package root) from bundled resources.
 PUBLIC_CHECKOUT_ROOT = Path(__file__).resolve().parents[2]
