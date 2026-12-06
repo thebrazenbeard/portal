@@ -75,8 +75,6 @@ from .route_resolver import PortalRouteAdvertisement
 from .session import PortalCommandSession
 from .task_currentness import LocalProjectRunnerTaskCurrentness
 from .wave_runtime import (
-import utils.transport
-import utils.session
     PortalWaveStore,
     execute_portal_source_proposal,
     prepare_portal_wave,
